@@ -32,9 +32,6 @@
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
 	"forwardPorts": [5432, 5000, 3000, 8000, 8080],
 
-	// Use 'postCreateCommand' to run commands after the container is created.
-	// "postCreateCommand": "python --version",
-
 	// Configure tool-specific properties.
 	"customizations": {
 		"vscode": {
@@ -45,10 +42,10 @@
 				"ms-toolsai.jupyter",
 				"ms-dotnettools.csdevkit",
 				"vscjava.vscode-maven",
-				"vscjava.vscode-gradle",
+				"vscjava.vscode-gradle"
 			]
 		}
-	},
+	}
 
 	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
 	// "remoteUser": "root"
